@@ -1,9 +1,16 @@
 # 💳 Credit Wise – Loan Approval Prediction System
 
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-black?style=for-the-badge\&logo=pandas)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge\&logo=scikitlearn)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge\&logo=jupyter)
+
 ## 📌 Project Overview
 
 **Credit Wise** is a Machine Learning project that predicts whether a loan application is likely to be approved based on an applicant's financial and personal details.
+
 The project demonstrates a complete end-to-end Machine Learning workflow, including data preprocessing, exploratory data analysis (EDA), feature engineering, model training, evaluation, and comparison of multiple classification algorithms.
+
 This project was developed to gain practical experience with supervised machine learning and understand how real-world data is prepared before building predictive models.
 
 ---
